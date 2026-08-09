@@ -1,7 +1,7 @@
 const { DataTypes } = require("sequelize");
 const sequelize = require("../database/sequelize");
 
-const Order = sequelize.define("Order", {
+const Order = sequelize.define("Orders", {
   id: {
     type: DataTypes.INTEGER,
     autoIncrement: true,
