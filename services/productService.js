@@ -14,6 +14,7 @@ const HIDDEN_PRODUCT_NAMES = new Set([
   "herbal growth blend",
   "herbal hair growth blend",
   "growth and shine hair oil",
+  "growth shine hair oil",
   "black seed oil"
 ]);
 
