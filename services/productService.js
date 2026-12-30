@@ -5,12 +5,14 @@ const Product = require("../models/product");
 const HIDDEN_PRODUCT_NAMES = new Set([
   "turmeric powder",
   "african wellness spice",
+  "africa wellness spice blend",
   "ground ginger",
   "neem powder",
   "herbal wellness tea",
   "natural glow skincare set",
   "rosemary hair oil",
   "herbal growth blend",
+  "herbal hair growth blend",
   "growth and shine hair oil",
   "black seed oil"
 ]);
