@@ -5,6 +5,7 @@ const Product = require("../models/product");
 const HIDDEN_PRODUCT_NAMES = new Set([
   "turmeric powder",
   "african wellness spice",
+  "african wellness spice blend",
   "africa wellness spice blend",
   "ground ginger",
   "neem powder",
@@ -15,7 +16,8 @@ const HIDDEN_PRODUCT_NAMES = new Set([
   "herbal hair growth blend",
   "growth and shine hair oil",
   "growth shine hair oil",
-  "black seed oil"
+  "black seed oil",
+  "castor oil"
 ]);
 
 const normalizeProductName = (name = "") =>
